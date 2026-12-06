@@ -48,3 +48,7 @@ div {
     box-shadow: 10px 5px 5px rgb(10, 184, 131);
 
 }
+
+.image > img {
+    width: 100%;
+}

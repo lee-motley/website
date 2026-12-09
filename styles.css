@@ -52,3 +52,28 @@ div {
 .image > img {
     width: 100%;
 }
+
+
+.small-image > img {
+    width: 10%;
+}
+
+#beaver {
+    
+}
+
+#beaver.walk {
+    animation: walk 7s ease-in-out;
+}
+
+@keyframes walk {
+    0% {transform: translateX(0)}
+    100% {transform: translateX(100vw)}
+
+}
+
+
+
+
+
+
